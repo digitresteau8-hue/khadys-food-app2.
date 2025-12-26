@@ -1,0 +1,9 @@
+{
+  "name": "KHADY'S FOOD & EVENT",
+  "short_name": "Khady's",
+  "description": "L'excellence de la gastronomie africaine à Niamey. Restaurant, Box Sauces et Traiteur.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
